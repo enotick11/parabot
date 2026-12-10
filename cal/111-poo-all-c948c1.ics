@@ -1,0 +1,192 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//PARAbot//Raspisanie SyktGU//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:PARAbot · 111-ПОо
+X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261207-1-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261207T053000Z
+DTEND:20261207T070000Z
+SUMMARY:Учебная практика/Учебная практика (о
+ знакомительная практика) · практика
+LOCATION:108/3
+DESCRIPTION:Преподаватель: Оверин Николай Ген
+ надьевич\nПара 1 · 08:30–10:00\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261207-2-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261207T071000Z
+DTEND:20261207T084000Z
+SUMMARY:Учебная практика/Учебная практика (о
+ знакомительная практика) · практика
+LOCATION:108/3
+DESCRIPTION:Преподаватель: Оверин Николай Ген
+ надьевич\nПара 2 · 10:10–11:40\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261207-3-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261207T094000Z
+DTEND:20261207T111000Z
+SUMMARY:История России · лекция
+LOCATION:318/3
+DESCRIPTION:Преподаватель: Мартынчук Татьяна 
+ Александровна\nПара 3 · 12:40–14:10\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261207-4-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261207T112000Z
+DTEND:20261207T125000Z
+SUMMARY:История России · лекция
+LOCATION:318/3
+DESCRIPTION:Преподаватель: Мартынчук Татьяна 
+ Александровна\nПара 4 · 14:20–15:50\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261208-1-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261208T053000Z
+DTEND:20261208T070000Z
+SUMMARY:Возрастная анатомия\, физиология и г
+ игиена · лекция
+LOCATION:242-243/8
+DESCRIPTION:Преподаватель: Рогачевская Ольга 
+ Васильевна\nПара 1 · 08:30–10:00\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261208-2-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261208T071000Z
+DTEND:20261208T084000Z
+SUMMARY:Психология · лекция
+LOCATION:242-243/8
+DESCRIPTION:Преподаватель: Волкова Ольга Алек
+ сандровна\nПара 2 · 10:10–11:40\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261208-3-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261208T094000Z
+DTEND:20261208T111000Z
+SUMMARY:Инженерная графика · лекция
+LOCATION:431/1
+DESCRIPTION:Преподаватель: Истомин Юрий Никол
+ аевич\nПара 3 · 12:40–14:10\nPARAbot · расписание 
+ СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261208-4-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261208T112000Z
+DTEND:20261208T125000Z
+SUMMARY:Физическая культура и спорт · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Голов Владимир Але
+ ксандрович\nПара 4 · 14:20–15:50\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261209-1-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261209T053000Z
+DTEND:20261209T070000Z
+SUMMARY:Введение в профессиональную деятель
+ ность · лекция
+LOCATION:104/3
+DESCRIPTION:Преподаватель: Майбуров Андрей Ге
+ нрихович\nПара 1 · 08:30–10:00\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261209-2-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261209T071000Z
+DTEND:20261209T084000Z
+SUMMARY:Введение в профессиональную деятель
+ ность · практика
+LOCATION:104/3
+DESCRIPTION:Преподаватель: Майбуров Андрей Ге
+ нрихович\nПара 2 · 10:10–11:40\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261211-1-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261211T053000Z
+DTEND:20261211T070000Z
+SUMMARY:Возрастная анатомия\, физиология и г
+ игиена · практика
+LOCATION:408/8
+DESCRIPTION:Преподаватель: Рогачевская Ольга 
+ Васильевна\nПара 1 · 08:30–10:00\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261211-2-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261211T071000Z
+DTEND:20261211T084000Z
+SUMMARY:Психология · практика
+LOCATION:410/8
+DESCRIPTION:Преподаватель: Смышляева Олеся Ми
+ хайловна\nПара 2 · 10:10–11:40\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261211-3-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261211T094000Z
+DTEND:20261211T111000Z
+SUMMARY:История России · практика
+LOCATION:427/1
+DESCRIPTION:Преподаватель: Редькин Михаил Оле
+ гович\nПара 3 · 12:40–14:10\nPARAbot · расписание 
+ СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261211-4-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261211T112000Z
+DTEND:20261211T125000Z
+SUMMARY:Иностранный язык · практика
+LOCATION:424/1
+DESCRIPTION:Преподаватель: Данилова Екатерина
+  Андреевна\nПара 4 · 14:20–15:50\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261212-1-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261212T053000Z
+DTEND:20261212T070000Z
+SUMMARY:Учебная практика/Учебная практика (о
+ знакомительная практика) · практика
+LOCATION:108/3
+DESCRIPTION:Преподаватель: Оверин Николай Ген
+ надьевич\nПара 1 · 08:30–10:00\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:7b63a764e3cf94ba-20261212-2-0-0@parabot
+DTSTAMP:20261210T180000Z
+DTSTART:20261212T071000Z
+DTEND:20261212T084000Z
+SUMMARY:Учебная практика/Учебная практика (о
+ знакомительная практика) · практика
+LOCATION:108/3
+DESCRIPTION:Преподаватель: Оверин Николай Ген
+ надьевич\nПара 2 · 10:10–11:40\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+END:VCALENDAR
