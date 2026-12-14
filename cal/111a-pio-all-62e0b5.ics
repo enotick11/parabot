@@ -6,10 +6,10 @@ METHOD:PUBLISH
 X-WR-CALNAME:PARAbot · 111а-ПИо
 X-WR-TIMEZONE:Europe/Moscow
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261026-1-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261026T053000Z
-DTEND:20261026T070000Z
+UID:e63102b436a33c42-20261214-1-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261214T053000Z
+DTEND:20261214T070000Z
 SUMMARY:Иностранный язык\, немецкий · практи
  ка
 LOCATION:313/2
@@ -18,22 +18,22 @@ DESCRIPTION:Преподаватель: Белова Наталья Вик
  е СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261026-2-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261026T071000Z
-DTEND:20261026T084000Z
-SUMMARY:Информатика и программирование · пр
- актика (2 п/г)
-LOCATION:504/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
- писание СыктГУ
+UID:e63102b436a33c42-20261214-2-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261214T071000Z
+DTEND:20261214T084000Z
+SUMMARY:Информационные технологии · практик
+ а (2 п/г)
+LOCATION:519/1
+DESCRIPTION:Преподаватель: Туркина Марина Сте
+ фановна\nПара 2 · 10:10–11:40\nPARAbot · расписани
+ е СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261026-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261026T094000Z
-DTEND:20261026T111000Z
+UID:e63102b436a33c42-20261214-3-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261214T094000Z
+DTEND:20261214T111000Z
 SUMMARY:Математика · лекция
 LOCATION:412/1
 DESCRIPTION:Преподаватель: Баженов Илья Ивано
@@ -41,336 +41,21 @@ DESCRIPTION:Преподаватель: Баженов Илья Ивано
  ктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261026-4-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261026T112000Z
-DTEND:20261026T125000Z
-SUMMARY:Иностранный язык · практика
-LOCATION:427/1
-DESCRIPTION:Преподаватель: Латыпов Рустем Аль
- бертович\nПара 4 · 14:20–15:50\nPARAbot · расписан
- ие СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261027-1-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261027T053000Z
-DTEND:20261027T070000Z
-SUMMARY:Информационные технологии · практик
- а (2 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Туркина Марина Сте
- фановна\nПара 1 · 08:30–10:00\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261027-2-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261027T071000Z
-DTEND:20261027T084000Z
-SUMMARY:Информатика и программирование · ле
- кция
-LOCATION:412/1
-DESCRIPTION:Преподаватель: Гольчевский Юрий В
- алентинович\nПара 2 · 10:10–11:40\nPARAbot · распи
- сание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261027-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261027T094000Z
-DTEND:20261027T111000Z
-SUMMARY:Математика · практика
-LOCATION:435/1
-DESCRIPTION:Преподаватель: Старцева Евгения Н
- иколаевна\nПара 3 · 12:40–14:10\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261027-4-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261027T112000Z
-DTEND:20261027T125000Z
-SUMMARY:Информационные технологии · практик
- а (2 п/г)
-LOCATION:245/1
-DESCRIPTION:Преподаватель: Туркина Марина Сте
- фановна\nПара 4 · 14:20–15:50\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-1-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T053000Z
-DTEND:20261028T070000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · лекция
-LOCATION:435/1
-DESCRIPTION:Преподаватель: Ермоленко Андрей В
- асильевич\nПара 1 · 08:30–10:00\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-2-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T071000Z
-DTEND:20261028T084000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (1 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 2 · 10:10–11:40\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-2-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T071000Z
-DTEND:20261028T084000Z
-SUMMARY:Информатика и программирование · пр
- актика (2 п/г)
-LOCATION:515/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-3-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T094000Z
-DTEND:20261028T111000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (1 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 3 · 12:40–14:10\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-3-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T094000Z
-DTEND:20261028T111000Z
-SUMMARY:Информатика и программирование · пр
- актика (2 п/г)
-LOCATION:515/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 3 · 12:40–14:10\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261028-4-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261028T112000Z
-DTEND:20261028T125000Z
-SUMMARY:Экономическая теория (л.) 242-243/8
-DESCRIPTION:Преподаватель: Куликова Анна Нико
- лаевна\nПара 4 · 14:20–15:50\nPARAbot · расписание
-  СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-1-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T053000Z
-DTEND:20261029T070000Z
-SUMMARY:Информатика и программирование · пр
- актика (1 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-1-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T053000Z
-DTEND:20261029T070000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (2 п/г)
-LOCATION:517/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 1 · 08:30–10:00\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-2-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T071000Z
-DTEND:20261029T084000Z
-SUMMARY:Информатика и программирование · пр
- актика (1 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-2-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T071000Z
-DTEND:20261029T084000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (2 п/г)
-LOCATION:517/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 2 · 10:10–11:40\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T094000Z
-DTEND:20261029T111000Z
-SUMMARY:История России · лекция
-LOCATION:412/1
-DESCRIPTION:Преподаватель: Яковлева Светлана 
- Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261029-4-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261029T112000Z
-DTEND:20261029T125000Z
-SUMMARY:Информационные технологии · лекция
-LOCATION:412/1
-DESCRIPTION:Преподаватель: Бабикова Надежда Н
- иколаевна\nПара 4 · 14:20–15:50\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261030-1-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261030T053000Z
-DTEND:20261030T070000Z
-SUMMARY:Информационные технологии · практик
- а (1 п/г)
-LOCATION:516/1
-DESCRIPTION:Преподаватель: Туркина Марина Сте
- фановна\nПара 1 · 08:30–10:00\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261030-2-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261030T071000Z
-DTEND:20261030T084000Z
-SUMMARY:История России · практика
-LOCATION:433/1
-DESCRIPTION:Преподаватель: Яковлева Светлана 
- Ильинична\nПара 2 · 10:10–11:40\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261030-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261030T094000Z
-DTEND:20261030T111000Z
-SUMMARY:История России · лекция
-LOCATION:412/1
-DESCRIPTION:Преподаватель: Яковлева Светлана 
- Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261030-4-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261030T112000Z
-DTEND:20261030T125000Z
+UID:e63102b436a33c42-20261214-4-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261214T112000Z
+DTEND:20261214T125000Z
 SUMMARY:Экономическая теория · практика
-LOCATION:425/1
+LOCATION:437/1
 DESCRIPTION:Преподаватель: Куликова Анна Нико
  лаевна\nПара 4 · 14:20–15:50\nPARAbot · расписание
   СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261031-1-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261031T053000Z
-DTEND:20261031T070000Z
-SUMMARY:Основы функционирования вычислител
- ьных систем · практика (1 п/г)
-LOCATION:517/1
-DESCRIPTION:Преподаватель: Плешев Дмитрий Але
- ксандрович\nПара 1 · 08:30–10:00\nPARAbot · распис
- ание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261031-2-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261031T071000Z
-DTEND:20261031T084000Z
-SUMMARY:Основы функционирования вычислител
- ьных систем · практика (1 п/г)
-LOCATION:517/1
-DESCRIPTION:Преподаватель: Плешев Дмитрий Але
- ксандрович\nПара 2 · 10:10–11:40\nPARAbot · распис
- ание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261031-3-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261031T094000Z
-DTEND:20261031T111000Z
-SUMMARY:Информатика и программирование · пр
- актика (1 п/г)
-LOCATION:504/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 3 · 12:40–14:10\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261102-1-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261102T053000Z
-DTEND:20261102T070000Z
-SUMMARY:Иностранный язык\, немецкий · практи
- ка
-LOCATION:313/2
-DESCRIPTION:Преподаватель: Белова Наталья Вик
- торовна\nПара 1 · 08:30–10:00\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261102-2-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261102T071000Z
-DTEND:20261102T084000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (1 п/г)
-LOCATION:517/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 2 · 10:10–11:40\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261102-2-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261102T071000Z
-DTEND:20261102T084000Z
-SUMMARY:Информатика и программирование · пр
- актика (2 п/г)
-LOCATION:518/1
-DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
- писание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261102-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261102T094000Z
-DTEND:20261102T111000Z
-SUMMARY:Математика · лекция
-LOCATION:412/1
-DESCRIPTION:Преподаватель: Баженов Илья Ивано
- вич\nПара 3 · 12:40–14:10\nPARAbot · расписание Сы
- ктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261103-1-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261103T053000Z
-DTEND:20261103T070000Z
+UID:e63102b436a33c42-20261215-1-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261215T053000Z
+DTEND:20261215T070000Z
 SUMMARY:Основы функционирования вычислител
  ьных систем · лекция
 LOCATION:411/1
@@ -379,10 +64,10 @@ DESCRIPTION:Преподаватель: Плешев Дмитрий Але
  ание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261103-2-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261103T071000Z
-DTEND:20261103T084000Z
+UID:e63102b436a33c42-20261215-2-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261215T071000Z
+DTEND:20261215T084000Z
 SUMMARY:Математика · практика
 LOCATION:431/1
 DESCRIPTION:Преподаватель: Старцева Евгения Н
@@ -390,45 +75,81 @@ DESCRIPTION:Преподаватель: Старцева Евгения Н
  ние СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261103-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261103T094000Z
-DTEND:20261103T111000Z
-SUMMARY:Иностранный язык · практика
-LOCATION:225/1
-DESCRIPTION:Преподаватель: Латыпов Рустем Аль
- бертович\nПара 3 · 12:40–14:10\nPARAbot · расписан
- ие СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261103-4-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261103T112000Z
-DTEND:20261103T125000Z
+UID:e63102b436a33c42-20261215-3-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261215T094000Z
+DTEND:20261215T111000Z
 SUMMARY:Информационные технологии · практик
  а (1 п/г)
-LOCATION:241/1
+LOCATION:517/1
 DESCRIPTION:Преподаватель: Туркина Марина Сте
- фановна\nПара 4 · 14:20–15:50\nPARAbot · расписани
+ фановна\nПара 3 · 12:40–14:10\nPARAbot · расписани
  е СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261105-2-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261105T071000Z
-DTEND:20261105T084000Z
+UID:e63102b436a33c42-20261216-1-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261216T053000Z
+DTEND:20261216T070000Z
+SUMMARY:Информатика и программирование · пр
+ актика (1 п/г)
+LOCATION:243/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261216-2-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261216T071000Z
+DTEND:20261216T084000Z
+SUMMARY:Иностранный язык · практика
+LOCATION:425/1
+DESCRIPTION:Преподаватель: Латыпов Рустем Аль
+ бертович\nПара 2 · 10:10–11:40\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261216-3-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261216T094000Z
+DTEND:20261216T111000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:250+252/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 3 · 12:40–14:10\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261216-4-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261216T112000Z
+DTEND:20261216T125000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:516/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 4 · 14:20–15:50\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261217-2-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261217T071000Z
+DTEND:20261217T084000Z
 SUMMARY:Информационные технологии · практик
  а (2 п/г)
-LOCATION:516/1
+LOCATION:518/1
 DESCRIPTION:Преподаватель: Туркина Марина Сте
  фановна\nПара 2 · 10:10–11:40\nPARAbot · расписани
  е СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261105-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261105T094000Z
-DTEND:20261105T111000Z
+UID:e63102b436a33c42-20261217-3-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261217T094000Z
+DTEND:20261217T111000Z
 SUMMARY:История России · лекция
 LOCATION:412/1
 DESCRIPTION:Преподаватель: Яковлева Светлана 
@@ -436,10 +157,10 @@ DESCRIPTION:Преподаватель: Яковлева Светлана
  ние СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261105-4-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261105T112000Z
-DTEND:20261105T125000Z
+UID:e63102b436a33c42-20261217-4-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261217T112000Z
+DTEND:20261217T125000Z
 SUMMARY:Физическая культура и спорт · лекция
 LOCATION:412/1
 DESCRIPTION:Преподаватель: Голов Владимир Але
@@ -447,69 +168,34 @@ DESCRIPTION:Преподаватель: Голов Владимир Але
  ание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261105-5-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261105T130000Z
-DTEND:20261105T143000Z
+UID:e63102b436a33c42-20261218-2-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261218T071000Z
+DTEND:20261218T084000Z
 SUMMARY:Физическая культура и спорт · практи
  ка
-LOCATION:427/1
+LOCATION:327/1
 DESCRIPTION:Преподаватель: Панченко Валерия В
- алерьевна\nПара 5 · 16:00–17:30\nPARAbot · расписа
+ алерьевна\nПара 2 · 10:10–11:40\nPARAbot · расписа
  ние СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261106-1-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261106T053000Z
-DTEND:20261106T070000Z
+UID:e63102b436a33c42-20261218-3-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261218T094000Z
+DTEND:20261218T111000Z
 SUMMARY:Информатика и программирование · пр
  актика (1 п/г)
-LOCATION:517/1
+LOCATION:502/1
 DESCRIPTION:Преподаватель: Виноградов Михаил 
- Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
+ Александрович\nПара 3 · 12:40–14:10\nPARAbot · рас
  писание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261106-1-2-1@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261106T053000Z
-DTEND:20261106T070000Z
-SUMMARY:Программирование в сетевых операцио
- нных средах · практика (2 п/г)
-LOCATION:504/1
-DESCRIPTION:Преподаватель: Захаров Иван Дмитр
- иевич\nПара 1 · 08:30–10:00\nPARAbot · расписание 
- СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261106-2-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261106T071000Z
-DTEND:20261106T084000Z
-SUMMARY:Информационные технологии · практик
- а (2 п/г)
-LOCATION:245/1
-DESCRIPTION:Преподаватель: Туркина Марина Сте
- фановна\nПара 2 · 10:10–11:40\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261106-3-0-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261106T094000Z
-DTEND:20261106T111000Z
-SUMMARY:Информационные технологии · лекция
-LOCATION:411/1
-DESCRIPTION:Преподаватель: Бабикова Надежда Н
- иколаевна\nПара 3 · 12:40–14:10\nPARAbot · расписа
- ние СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:e63102b436a33c42-20261106-4-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261106T112000Z
-DTEND:20261106T125000Z
+UID:e63102b436a33c42-20261218-4-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261218T112000Z
+DTEND:20261218T125000Z
 SUMMARY:Информационные технологии · практик
  а (1 п/г)
 LOCATION:516/1
@@ -518,51 +204,203 @@ DESCRIPTION:Преподаватель: Туркина Марина Сте
  е СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261107-1-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261107T053000Z
-DTEND:20261107T070000Z
-SUMMARY:Основы функционирования вычислител
- ьных систем · практика (2 п/г)
-LOCATION:518/1
-DESCRIPTION:Преподаватель: Плешев Дмитрий Але
- ксандрович\nПара 1 · 08:30–10:00\nPARAbot · распис
- ание СыктГУ
+UID:e63102b436a33c42-20261219-1-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261219T053000Z
+DTEND:20261219T070000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:502/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
+ писание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261107-2-2-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261107T071000Z
-DTEND:20261107T084000Z
-SUMMARY:Основы функционирования вычислител
- ьных систем · практика (2 п/г)
-LOCATION:518/1
-DESCRIPTION:Преподаватель: Плешев Дмитрий Але
- ксандрович\nПара 2 · 10:10–11:40\nPARAbot · распис
- ание СыктГУ
+UID:e63102b436a33c42-20261219-2-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261219T071000Z
+DTEND:20261219T084000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:502/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
+ писание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261107-3-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261107T094000Z
-DTEND:20261107T111000Z
+UID:e63102b436a33c42-20261221-1-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261221T053000Z
+DTEND:20261221T070000Z
+SUMMARY:Иностранный язык\, немецкий · практи
+ ка
+LOCATION:313/2
+DESCRIPTION:Преподаватель: Белова Наталья Вик
+ торовна\nПара 1 · 08:30–10:00\nPARAbot · расписани
+ е СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261221-2-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261221T071000Z
+DTEND:20261221T084000Z
+SUMMARY:Физическая культура и спорт · практи
+ ка
+LOCATION:439/1
+DESCRIPTION:Преподаватель: Панченко Валерия В
+ алерьевна\nПара 2 · 10:10–11:40\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261221-3-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261221T094000Z
+DTEND:20261221T111000Z
+SUMMARY:Физическая культура и спорт · практи
+ ка
+LOCATION:439/1
+DESCRIPTION:Преподаватель: Панченко Валерия В
+ алерьевна\nПара 3 · 12:40–14:10\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261221-4-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261221T112000Z
+DTEND:20261221T125000Z
+SUMMARY:Иностранный язык · практика
+LOCATION:431/1
+DESCRIPTION:Преподаватель: Латыпов Рустем Аль
+ бертович\nПара 4 · 14:20–15:50\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261223-3-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261223T094000Z
+DTEND:20261223T111000Z
 SUMMARY:Информатика и программирование · пр
  актика (1 п/г)
-LOCATION:504/1
+LOCATION:516/1
 DESCRIPTION:Преподаватель: Виноградов Михаил 
  Александрович\nПара 3 · 12:40–14:10\nPARAbot · рас
  писание СыктГУ
 END:VEVENT
 BEGIN:VEVENT
-UID:e63102b436a33c42-20261107-4-1-0@parabot
-DTSTAMP:20261027T203200Z
-DTSTART:20261107T112000Z
-DTEND:20261107T125000Z
+UID:e63102b436a33c42-20261223-4-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261223T112000Z
+DTEND:20261223T125000Z
 SUMMARY:Информатика и программирование · пр
  актика (1 п/г)
-LOCATION:504/1
+LOCATION:516/1
 DESCRIPTION:Преподаватель: Виноградов Михаил 
  Александрович\nПара 4 · 14:20–15:50\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261223-5-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261223T130000Z
+DTEND:20261223T143000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:516/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 5 · 16:00–17:30\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261223-6-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261223T144000Z
+DTEND:20261223T161000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:516/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 6 · 17:40–19:10\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261224-1-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261224T053000Z
+DTEND:20261224T070000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:515/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261224-2-2-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261224T071000Z
+DTEND:20261224T084000Z
+SUMMARY:Информатика и программирование · пр
+ актика (2 п/г)
+LOCATION:515/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261224-3-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261224T094000Z
+DTEND:20261224T111000Z
+SUMMARY:История России · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Яковлева Светлана 
+ Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261224-4-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261224T112000Z
+DTEND:20261224T125000Z
+SUMMARY:Информационные технологии · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Бабикова Надежда Н
+ иколаевна\nПара 4 · 14:20–15:50\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261225-3-0-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261225T094000Z
+DTEND:20261225T111000Z
+SUMMARY:История России · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Яковлева Светлана 
+ Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261226-1-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261226T053000Z
+DTEND:20261226T070000Z
+SUMMARY:Информатика и программирование · пр
+ актика (1 п/г)
+LOCATION:518/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 1 · 08:30–10:00\nPARAbot · рас
+ писание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:e63102b436a33c42-20261226-2-1-0@parabot
+DTSTAMP:20261214T171700Z
+DTSTART:20261226T071000Z
+DTEND:20261226T084000Z
+SUMMARY:Информатика и программирование · пр
+ актика (1 п/г)
+LOCATION:518/1
+DESCRIPTION:Преподаватель: Виноградов Михаил 
+ Александрович\nПара 2 · 10:10–11:40\nPARAbot · рас
  писание СыктГУ
 END:VEVENT
 END:VCALENDAR
