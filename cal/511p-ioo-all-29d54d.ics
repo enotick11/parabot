@@ -5,4 +5,86 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PARAbot · 511п-ИОо
 X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261221-2-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261221T071000Z
+DTEND:20261221T084000Z
+SUMMARY:Физическая культура и спорт · практи
+ ка
+LOCATION:240/1
+DESCRIPTION:Преподаватель: Собянин Александр 
+ Алексеевич\nПара 2 · 10:10–11:40\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261222-2-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261222T071000Z
+DTEND:20261222T084000Z
+SUMMARY:Философия · лекция
+LOCATION:135-136/8
+DESCRIPTION:Преподаватель: Дудар Татьяна Евге
+ ньевна\nПара 2 · 10:10–11:40\nPARAbot · расписание
+  СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261222-3-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261222T094000Z
+DTEND:20261222T111000Z
+SUMMARY:Иностранный язык · практика
+LOCATION:225/1
+DESCRIPTION:Преподаватель: Данилова Екатерина
+  Андреевна\nПара 3 · 12:40–14:10\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261223-2-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261223T071000Z
+DTEND:20261223T084000Z
+SUMMARY:Технологии цифрового образования · 
+ лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Мизев Евгений Иван
+ ович\nПара 2 · 10:10–11:40\nPARAbot · расписание С
+ ыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261226-2-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261226T071000Z
+DTEND:20261226T084000Z
+SUMMARY:История правовых и политических уче
+ ний · лекция
+LOCATION:201/4
+DESCRIPTION:Преподаватель: Кутузова Анастасия
+  Александровна\nПара 2 · 10:10–11:40\nPARAbot · ра
+ списание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261226-3-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261226T094000Z
+DTEND:20261226T111000Z
+SUMMARY:История правовых и политических уче
+ ний · лекция
+LOCATION:201/4
+DESCRIPTION:Преподаватель: Кутузова Анастасия
+  Александровна\nПара 3 · 12:40–14:10\nPARAbot · ра
+ списание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:8dfeaf88b0f1cf32-20261226-4-0-0@parabot
+DTSTAMP:20261221T211700Z
+DTSTART:20261226T112000Z
+DTEND:20261226T125000Z
+SUMMARY:Введение в профессиональную деятель
+ ность · практика
+LOCATION:201/4
+DESCRIPTION:Преподаватель: Кутузова Анастасия
+  Александровна\nПара 4 · 14:20–15:50\nPARAbot · ра
+ списание СыктГУ
+END:VEVENT
 END:VCALENDAR
