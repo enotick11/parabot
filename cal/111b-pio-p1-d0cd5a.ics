@@ -5,4 +5,60 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PARAbot · 111б-ПИо · 1 п/г
 X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+UID:d53563bc85cb84b6-20261223-3-0-0@parabot
+DTSTAMP:20261223T164100Z
+DTSTART:20261223T094000Z
+DTEND:20261223T111000Z
+SUMMARY:Иностранный язык · практика
+LOCATION:425/1
+DESCRIPTION:Преподаватель: Латыпов Рустем Аль
+ бертович\nПара 3 · 12:40–14:10\nPARAbot · расписан
+ ие СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:d53563bc85cb84b6-20261224-3-0-0@parabot
+DTSTAMP:20261223T164100Z
+DTSTART:20261224T094000Z
+DTEND:20261224T111000Z
+SUMMARY:История России · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Яковлева Светлана 
+ Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:d53563bc85cb84b6-20261224-4-0-0@parabot
+DTSTAMP:20261223T164100Z
+DTSTART:20261224T112000Z
+DTEND:20261224T125000Z
+SUMMARY:Информационные технологии · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Бабикова Надежда Н
+ иколаевна\nПара 4 · 14:20–15:50\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:d53563bc85cb84b6-20261225-2-0-0@parabot
+DTSTAMP:20261223T164100Z
+DTSTART:20261225T071000Z
+DTEND:20261225T084000Z
+SUMMARY:Физическая культура и спорт · практи
+ ка
+LOCATION:239/1
+DESCRIPTION:Преподаватель: Панченко Валерия В
+ алерьевна\nПара 2 · 10:10–11:40\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:d53563bc85cb84b6-20261225-3-0-0@parabot
+DTSTAMP:20261223T164100Z
+DTSTART:20261225T094000Z
+DTEND:20261225T111000Z
+SUMMARY:История России · лекция
+LOCATION:412/1
+DESCRIPTION:Преподаватель: Яковлева Светлана 
+ Ильинична\nПара 3 · 12:40–14:10\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
 END:VCALENDAR
