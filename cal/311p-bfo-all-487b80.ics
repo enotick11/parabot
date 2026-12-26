@@ -5,4 +5,98 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PARAbot · 311п-БФо
 X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261221-3-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261221T094000Z
+DTEND:20261221T111000Z
+SUMMARY:Чрезвычайные ситуации природного ха
+ рактера · лекция
+LOCATION:Лыж база/6
+DESCRIPTION:Преподаватель: Игушева Людмила Ив
+ ановна\nПара 3 · 12:40–14:10\nPARAbot · расписание
+  СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261221-4-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261221T112000Z
+DTEND:20261221T125000Z
+SUMMARY:Чрезвычайные ситуации природного ха
+ рактера · практика
+LOCATION:Лыж база/6
+DESCRIPTION:Преподаватель: Игушева Людмила Ив
+ ановна\nПара 4 · 14:20–15:50\nPARAbot · расписание
+  СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261222-1-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261222T053000Z
+DTEND:20261222T070000Z
+SUMMARY:Психология · лекция
+LOCATION:301-302/8
+DESCRIPTION:Преподаватель: Савчина Марина Дми
+ триевна\nПара 1 · 08:30–10:00\nPARAbot · расписани
+ е СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261222-2-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261222T071000Z
+DTEND:20261222T084000Z
+SUMMARY:Возрастная анатомия\, физиология и г
+ игиена · лекция
+LOCATION:202-203/8
+DESCRIPTION:Преподаватель: Рогачевская Ольга 
+ Васильевна\nПара 2 · 10:10–11:40\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261222-3-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261222T094000Z
+DTEND:20261222T111000Z
+SUMMARY:Технологии цифрового образования · 
+ лекция
+LOCATION:202-203/8
+DESCRIPTION:Преподаватель: Мизев Евгений Иван
+ ович\nПара 3 · 12:40–14:10\nPARAbot · расписание С
+ ыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261223-2-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261223T071000Z
+DTEND:20261223T084000Z
+SUMMARY:Психология · практика
+LOCATION:312/8
+DESCRIPTION:Преподаватель: Евсеева Антонина Н
+ иколаевна\nПара 2 · 10:10–11:40\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261224-1-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261224T053000Z
+DTEND:20261224T070000Z
+SUMMARY:История физической культуры · лекци
+ я
+LOCATION:441/1
+DESCRIPTION:Преподаватель: Голов Владимир Але
+ ксандрович\nПара 1 · 08:30–10:00\nPARAbot · распис
+ ание СыктГУ
+END:VEVENT
+BEGIN:VEVENT
+UID:76826ec4bcfa10a8-20261224-2-0-0@parabot
+DTSTAMP:20261226T025200Z
+DTSTART:20261224T071000Z
+DTEND:20261224T084000Z
+SUMMARY:Теория и методика гимнастики · практ
+ ика
+LOCATION:Зал №3/1
+DESCRIPTION:Преподаватель: Панченко Валерия В
+ алерьевна\nПара 2 · 10:10–11:40\nPARAbot · расписа
+ ние СыктГУ
+END:VEVENT
 END:VCALENDAR
