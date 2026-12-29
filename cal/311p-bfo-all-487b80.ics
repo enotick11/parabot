@@ -5,27 +5,4 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PARAbot · 311п-БФо
 X-WR-TIMEZONE:Europe/Moscow
-BEGIN:VEVENT
-UID:76826ec4bcfa10a8-20270109-2-0-0@parabot
-DTSTAMP:20261229T012200Z
-DTSTART:20270109T071000Z
-DTEND:20270109T084000Z
-SUMMARY:Возрастная анатомия\, физиология и г
- игиена (зач.)
-LOCATION:415-416/8
-DESCRIPTION:Преподаватель: Рогачевская Ольга 
- Васильевна\nПара 2 · 10:10–11:40\nPARAbot · распис
- ание СыктГУ
-END:VEVENT
-BEGIN:VEVENT
-UID:76826ec4bcfa10a8-20270109-3-0-0@parabot
-DTSTAMP:20261229T012200Z
-DTSTART:20270109T094000Z
-DTEND:20270109T111000Z
-SUMMARY:Иностранный язык\, нем (зач.)
-LOCATION:403/2
-DESCRIPTION:Преподаватель: Белова Наталья Вик
- торовна\nПара 3 · 12:40–14:10\nPARAbot · расписани
- е СыктГУ
-END:VEVENT
 END:VCALENDAR
